@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <title>ВКО — Карта нарушений (WA + TG + Модерация)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Leaflet & markercluster CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"/>
+
+  <!-- Твои стили -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Верхняя панель -->
+  <div id="topbar">
+    <div class="brand"><span class="dot"></span> ВКО — Карта нарушений</div>
+    <div class="filters">
+      <label>Период:
+        <select id="daysSelect">
+          <option value="1">24 часа</option>
+          <option value="3">3 дня</option>
+          <option value="7" selected>7 дней</option>
+          <option value="30">30 дней</option>
+          <option value="90">90 дней</option>
+        </select>
+      </label>
+      <label class="chk"><input type="checkbox" id="heatToggle" /> Heatmap</label>
+      <label class="chk" title="Если API ещё нет — включи демо-точки">
+        <input type="checkbox" id="demoToggle" /> Демо-режим
+      </label>
+      <button id="refreshBtn">Обновить</button>
+      <button id="locBtn" title="Моё местоположение">📍</button>
+
+      <!-- Модерация / Админ -->
+      <button id="loginBtn" class="ghost">Войти (модератор)</button>
+      <button id="modToggleBtn" class="ghost" style="display:none">Панель модерации</button>
+      <button id="adminToggleBtn" class="ghost" style="display:none">Админ-панель</button>
+      <button id="logoutBtn" class="ghost danger" style="display:none">Выйти</button>
+    </div>
+  </div>
+
+  <!-- Статус ботов -->
+  <div id="statusbar">
+    <div class="bot">
+      <div class="name">WhatsApp</div><div class="badge" id="waStatus">—</div>
+      <a id="waReportBtn" class="cta" target="_blank" rel="noopener">Сообщить в WhatsApp</a>
+    </div>
+    <div class="bot">
+      <div class="name">Telegram</div><div class="badge" id="tgStatus">—</div>
+      <a id="tgReportBtn" class="cta" target="_blank" rel="noopener">Сообщить в Telegram</a>
+    </div>
+    <div class="hint">Координаты берутся из центра карты</div>
+  </div>
+
+  <!-- Карта -->
+  <div id="map"></div>
+
+  <!-- Легенда -->
+  <div id="legend">
+    <div><span class="b cat-z"></span> Закладчики</div>
+    <div><span class="b cat-g"></span> Нарко граффити</div>
+    <div><span class="b cat-p"></span> Нарко притон</div>
+    <div><span class="b pending"></span> На модерации</div>
+  </div>
+
+  <!-- Модал входа -->
+  <div id="loginModal" class="modal" hidden>
+    <div class="modal-content">
+      <h3>Вход модератора</h3>
+      <label>Логин <input id="loginUser" type="text" autocomplete="username"></label>
+      <label>Пароль <input id="loginPass" type="password" autocomplete="current-password"></label>
+      <div class="row">
+        <button id="doLoginBtn">Войти</button>
+        <button class="ghost" id="closeLoginBtn">Отмена</button>
+      </div>
+      <div id="loginError" class="error" style="display:none"></div>
+    </div>
+  </div>
+
+  <!-- Панель модерации -->
+  <div id="moderationPanel" class="panel" hidden>
+    <div class="panel-head">
+      <div>На модерации</div>
+      <button id="closePanelBtn" class="ghost">✕</button>
+    </div>
+    <div class="panel-body">
+      <div id="pendingList" class="list">Загрузка...</div>
+    </div>
+  </div>
+
+  <!-- Админ-панель -->
+  <div id="adminPanel" class="panel" hidden>
+    <div class="panel-head">
+      <div>Админ-панель: модераторы</div>
+      <button id="closeAdminBtn" class="ghost">✕</button>
+    </div>
+    <div class="panel-body">
+      <div class="list" id="modsList">Загрузка...</div>
+      <div class="card">
+        <h4 style="margin:6px 0 8px">Добавить модератора</h4>
+        <label>Логин <input type="text" id="newModUser" placeholder="username"></label>
+        <label>Пароль <input type="text" id="newModPass" placeholder="введите пароль" required></label>
+        <div class="actions">
+          <button id="createModBtn">Создать модератора</button>
+        </div>
+        <div id="adminMsg" class="meta"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Скрипты: порядок ВАЖЕН -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <!-- Правильный файл плагина кластеров: leaflet.markercluster.js -->
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+  <script src="https://unpkg.com/leaflet.heat/dist/leaflet-heat.js"></script>
+  <script src="https://unpkg.com/@turf/turf@6.5.0/turf.min.js"></script>
+
+  <!-- логика -->
+  <script src="app.js"></script>
+</body>
+</html>

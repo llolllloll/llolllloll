@@ -1,0 +1,166 @@
+{
+  "users": [
+    {
+      "id": "Uyqj-j5OKMsYuQRuO3_zh",
+      "username": "Fogel",
+      "password": "$2b$10$kRoeViGwm/oDJEtiiZqgOefEgPyCZ.mxluj2TSAhHiytC4EPJrUgy",
+      "role": "owner",
+      "status": "active"
+    },
+    {
+      "id": "_Minh4F1t7lr6igTixBPR",
+      "username": "Timur",
+      "password": "$2b$10$XKKWK3gE.IwsaTW2xwPYQeE2MSfhpW1OnW7Hwg9HzOwG6uov8/Mm6",
+      "role": "moderator",
+      "status": "active"
+    }
+  ],
+  "reports": [
+    {
+      "id": "CqfdLT9JMSL0kMJK8zG5e",
+      "lat": 49.95548,
+      "lng": 82.613686,
+      "address": "",
+      "comment": "Лашсщылцоа",
+      "category": "overdose",
+      "photos": [
+        "https://api.telegram.org/file/bot8002915261:AAFIFmuaLrhCzyzVsZpNbczWnO7efl7I3H8/photos/file_14.jpg"
+      ],
+      "via": "telegram",
+      "telegram": {
+        "user_id": 1400114581,
+        "username": "GruXer112"
+      },
+      "ts": 1761859559232,
+      "status": "rejected"
+    },
+    {
+      "id": "tOp_k-ugD97-B0Ynblz9e",
+      "lat": 49.95548,
+      "lng": 82.613686,
+      "address": "",
+      "comment": "Дсдсщслслччллчлвшулкоатаь алщчлчь клсшчоуоко",
+      "category": "narko_graffiti",
+      "photos": [
+        "https://api.telegram.org/file/bot8002915261:AAFIFmuaLrhCzyzVsZpNbczWnO7efl7I3H8/photos/file_15.jpg"
+      ],
+      "via": "telegram",
+      "telegram": {
+        "user_id": 1400114581,
+        "username": "GruXer112"
+      },
+      "ts": 1761859951979,
+      "status": "rejected"
+    },
+    {
+      "id": "-ejK_3KeH16W9qqqHb-5s",
+      "lat": 49.95548,
+      "lng": 82.613686,
+      "address": "",
+      "comment": "Гщмщосзрсзрмэо",
+      "category": "narko_graffiti",
+      "photos": [
+        "https://api.telegram.org/file/bot8002915261:AAFIFmuaLrhCzyzVsZpNbczWnO7efl7I3H8/photos/file_16.jpg"
+      ],
+      "via": "telegram",
+      "telegram": {
+        "user_id": 1400114581,
+        "username": "GruXer112"
+      },
+      "ts": 1761860276688,
+      "status": "rejected"
+    },
+    {
+      "id": "ZkqLuTDLmm8fs0kkPeBYh",
+      "lat": null,
+      "lng": null,
+      "address": "Астанаи4",
+      "comment": "Роигигигт",
+      "category": "zakladchik",
+      "photos": [
+        "AgACAgIAAxkBAAIB52kEJlqIJWv9NPJVMWB4l3qX_QlBAAIc9zEbQjwYSH0sTbGKtwi0AQADAgADeQADNgQ"
+      ],
+      "via": "telegram",
+      "telegram": {
+        "user_id": 1400114581,
+        "username": null
+      },
+      "ts": 1761884098513,
+      "status": "pending"
+    },
+    {
+      "id": "J3FGBU5tz8_TaGId0of-C",
+      "lat": null,
+      "lng": null,
+      "address": "Астана 56 кв 16",
+      "comment": "Нарко притон",
+      "category": "priton",
+      "photos": [
+        "AgACAgIAAxkBAAIB52kEJlqIJWv9NPJVMWB4l3qX_QlBAAIc9zEbQjwYSH0sTbGKtwi0AQADAgADeQADNgQ",
+        "AgACAgIAAxkBAAICjGkENt--7TLyHM23yZXILauC2CutAAIY9zEbQjwYSA_lU-x-PrRJAQADAgADeQADNgQ",
+        "AgACAgIAAxkBAAICjWkENt9sLY47PlseRcpDvIXQn_mIAAKC_DEbMagpSJDe90jQuC-6AQADAgADeQADNgQ"
+      ],
+      "via": "telegram",
+      "telegram": {
+        "user_id": 1400114581,
+        "username": null
+      },
+      "ts": 1761884099682,
+      "status": "pending"
+    },
+    {
+      "id": "JOzTqxFmBgLW6NE7JqM6m",
+      "lat": null,
+      "lng": null,
+      "address": "Улица Назарбаева 60",
+      "comment": "11111",
+      "category": "priton",
+      "photos": [
+        "AgACAgIAAxkBAAIC1mkEj_AKa5ugm8gtQIfRR8lOS1yXAAJH_jEbLjUpSGZblqaexaXFAQADAgADeQADNgQ"
+      ],
+      "via": "telegram",
+      "telegram": {
+        "user_id": 6390550409,
+        "username": null
+      },
+      "ts": 1761906671837,
+      "status": "pending"
+    },
+    {
+      "id": "nE-Z_QGWpbUzbO6Elvi-9",
+      "lat": null,
+      "lng": null,
+      "address": "Улица серекбаева 19",
+      "comment": "Притон",
+      "category": "priton",
+      "photos": [
+        "AgACAgIAAxkBAAIC9mkEkSxMbKqjW4YbftqEvkoocdQmAAL9_jEbMagpSNGG8hbNPPg9AQADAgADeQADNgQ"
+      ],
+      "via": "telegram",
+      "telegram": {
+        "user_id": 1400114581,
+        "username": null
+      },
+      "ts": 1761906989474,
+      "status": "pending"
+    },
+    {
+      "id": "vjxCCEDADN8SuwUKi2Ix4",
+      "lat": 49.9657373,
+      "lng": 82.6067793,
+      "address": "улица Михаэлиса 11",
+      "comment": "Человек составил закладку",
+      "category": "Закладчики",
+      "photos": [
+        "AgACAgIAAxkBAAIDQmkErDZbcQYZEtN-u_9Sc9kyEEOFAAJu-zEbaBkpSFBZqWaH06zTAQADAgADeQADNgQ"
+      ],
+      "via": "telegram",
+      "telegram": {
+        "user_id": 7270705552,
+        "username": null
+      },
+      "ts": 1761914043748,
+      "status": "approved"
+    }
+  ]
+}

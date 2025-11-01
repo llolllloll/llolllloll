@@ -1,0 +1,47 @@
+{
+  "users": [
+    {
+      "id": "owner_main",
+      "username": "Fogel",
+      "password": "$2b$10$EiP/5nE8tNC725ZkQI7RbOSMReGllVfu9.IrRpDAy4OITILKUpu5u",
+      "role": "owner",
+      "status": "active"
+    }
+  ],
+  "reports": [
+    {
+      "id": "demo-1",
+      "status": "approved",
+      "category": "Закладчики",
+      "ts": "2025-10-29T12:00:00.000Z",
+      "address": "ВКО, демо-адрес 1",
+      "description": "Демо-описание",
+      "measures": "—",
+      "photos": [],
+      "geom": {
+        "type": "Point",
+        "coordinates": [
+          82.607,
+          49.948
+        ]
+      }
+    },
+    {
+      "id": "demo-2",
+      "status": "pending",
+      "category": "Нарко граффити",
+      "ts": "2025-10-29T15:20:00.000Z",
+      "address": "ВКО, демо-адрес 2",
+      "description": "Ждёт модерации",
+      "measures": "—",
+      "photos": [],
+      "geom": {
+        "type": "Point",
+        "coordinates": [
+          83.022,
+          49.972
+        ]
+      }
+    }
+  ]
+}
